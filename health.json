@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-11-23 18:36",
+  "refreshed_at": "2026-11-30 19:25",
   "scrapers": [
     {
       "name": "alibaba",
@@ -45,14 +45,14 @@
     },
     {
       "name": "bilibili_social",
-      "count": 29,
-      "prev_count": 30,
+      "count": 30,
+      "prev_count": 29,
       "status": "ok"
     },
     {
       "name": "bytedance",
-      "count": 172,
-      "prev_count": 173,
+      "count": 176,
+      "prev_count": 172,
       "status": "ok"
     },
     {
@@ -171,14 +171,14 @@
     },
     {
       "name": "kuaishou_zhaopin_intern",
-      "count": 114,
-      "prev_count": 112,
+      "count": 113,
+      "prev_count": 114,
       "status": "ok"
     },
     {
       "name": "kuaishou_zhaopin_social",
-      "count": 136,
-      "prev_count": 149,
+      "count": 128,
+      "prev_count": 136,
       "status": "ok"
     },
     {
@@ -309,8 +309,8 @@
     },
     {
       "name": "pdd_social",
-      "count": 12,
-      "prev_count": 11,
+      "count": 10,
+      "prev_count": 12,
       "status": "ok"
     },
     {
@@ -375,8 +375,8 @@
     },
     {
       "name": "tencent",
-      "count": 165,
-      "prev_count": 170,
+      "count": 168,
+      "prev_count": 165,
       "status": "ok"
     },
     {
@@ -418,13 +418,13 @@
     {
       "name": "wangyi",
       "count": 44,
-      "prev_count": 48,
+      "prev_count": 44,
       "status": "ok"
     },
     {
       "name": "xiaohongshu",
-      "count": 39,
-      "prev_count": 38,
+      "count": 38,
+      "prev_count": 39,
       "status": "ok"
     },
     {
@@ -436,7 +436,7 @@
     {
       "name": "xiaomi_intern",
       "count": 21,
-      "prev_count": 20,
+      "prev_count": 21,
       "status": "ok"
     },
     {
@@ -495,6 +495,6 @@
     }
   ],
   "warnings": [],
-  "actions_run_id": "45153333712",
+  "actions_run_id": "46404388724",
   "status": "ok"
 }
