@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "generated_at": "2026-11-30 11:12:44",
-    "duration_sec": 70.8,
-    "total_raw": 184,
-    "after_dedup": 167,
-    "kept": 38,
+    "generated_at": "2026-12-07 11:09:00",
+    "duration_sec": 59.1,
+    "total_raw": 186,
+    "after_dedup": 168,
+    "kept": 36,
     "kept_by_error": 0,
-    "excluded_hard": 129,
+    "excluded_hard": 132,
     "excluded_not_ai": 0,
     "excluded_tech": 0
   },
@@ -20,6 +20,16 @@
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/22949",
       "positionId": "22949"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "AI相关(命中AI关键词: ['AI', '大模型', 'Agent', '多模态', '视觉']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
+      "title": "AI产品经理（创新方向）",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/23289",
+      "positionId": "23289"
     },
     {
       "decision": "KEPT",
@@ -114,6 +124,16 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
+      "reason": "AI相关(命中AI关键词: ['AI', '大模型', '多模态']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
+      "title": "社区AI搜索产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/16254",
+      "positionId": "16254"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
       "reason": "AI相关(命中AI关键词: ['AI', 'Agent', '智能']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
       "title": "社区AI策略产品经理",
       "type": "社招",
@@ -130,16 +150,6 @@
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/22167",
       "positionId": "22167"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "AI相关(命中AI关键词: ['AI', '大模型', '多模态']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
-      "title": "社区AI搜索产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/16254",
-      "positionId": "16254"
     },
     {
       "decision": "KEPT",
@@ -184,22 +194,32 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "AI相关(命中AI关键词: ['Agent']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
-      "title": "Agent工具产品经理（点点训练）",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/21196",
-      "positionId": "21196"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
       "reason": "AI相关(命中AI关键词: ['AI']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
       "title": "AI开放生态产品经理（小工具）",
       "type": "社招",
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/21472",
       "positionId": "21472"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "AI相关(命中AI关键词: ['AI', 'Agent', '多模态']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
+      "title": "交易产品经理（AI 购物方向）",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/22793",
+      "positionId": "22793"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "AI相关(命中AI关键词: ['Agent']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
+      "title": "Agent工具产品经理（点点训练）",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/21196",
+      "positionId": "21196"
     },
     {
       "decision": "KEPT",
@@ -214,32 +234,12 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "AI相关(命中AI关键词: ['AI', '多模态']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
-      "title": "社区AI多模态产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/22839",
-      "positionId": "22839"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
       "reason": "AI相关(命中AI关键词: ['AI']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
       "title": "AI频道&主框架产品经理",
       "type": "社招",
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/22265",
       "positionId": "22265"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "AI相关(命中AI关键词: ['AI', 'Agent', '多模态']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
-      "title": "交易产品经理（AI 购物方向）",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/22793",
-      "positionId": "22793"
     },
     {
       "decision": "KEPT",
@@ -324,16 +324,6 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "AI相关(命中AI关键词: ['AI', 'Agent']) | 技术门槛可接受 | tech_score=6, 信号词=['RLHF(+3)', '模型训练(+3)'], product_score=5",
-      "title": "点点 AI 平台产品经理实习生",
-      "type": "实习",
-      "bu": "其他项目",
-      "url": "https://job.xiaohongshu.com/position/22933",
-      "positionId": "22933"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
       "reason": "AI相关(命中AI关键词: ['AI', 'Agent']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=1",
       "title": "AI Agents 创造者工具产品经理实习生",
       "type": "实习",
@@ -350,16 +340,6 @@
       "bu": "2027 校园招聘",
       "url": "https://job.xiaohongshu.com/position/22065",
       "positionId": "22065"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "AI相关(命中AI关键词: ['AI', '大模型', 'Agent', '智能']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
-      "title": "AI策略产品经理（大模型/Agent方向）实习",
-      "type": "实习",
-      "bu": "其他项目",
-      "url": "https://job.xiaohongshu.com/position/21729",
-      "positionId": "21729"
     },
     {
       "decision": "KEPT",
@@ -384,12 +364,12 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "AI相关(命中AI关键词: ['AI', 'AIGC']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
-      "title": "搜索广告产品实习生｜AIGC方向",
+      "reason": "AI相关(命中AI关键词: ['智能']) | 技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
+      "title": "小红书智能客服产品实习生",
       "type": "实习",
       "bu": "其他项目",
-      "url": "https://job.xiaohongshu.com/position/22977",
-      "positionId": "22977"
+      "url": "https://job.xiaohongshu.com/position/23264",
+      "positionId": "23264"
     }
   ],
   "EXCLUDED_TECH": [],
@@ -404,16 +384,6 @@
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/22235",
       "positionId": "22235"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：创新产品经理",
-      "title": "创新产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/19321",
-      "positionId": "19321"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -438,22 +408,22 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
+      "reason": "标题不含AI相关词：流量策略产品经理",
+      "title": "流量策略产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/8331",
+      "positionId": "8331"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
       "reason": "标题不含AI相关词：推荐策略产品经理",
       "title": "推荐策略产品经理",
       "type": "社招",
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/23239",
       "positionId": "23239"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：增长策略产品经理",
-      "title": "增长策略产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/23094",
-      "positionId": "23094"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -468,12 +438,12 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：流量策略产品经理",
-      "title": "流量策略产品经理",
+      "reason": "标题不含AI相关词：视频发布产品经理",
+      "title": "视频发布产品经理",
       "type": "社招",
       "bu": "",
-      "url": "https://job.xiaohongshu.com/position/8331",
-      "positionId": "8331"
+      "url": "https://job.xiaohongshu.com/position/23115",
+      "positionId": "23115"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -508,16 +478,6 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：「蒲公英」- B端产品经理",
-      "title": "「蒲公英」- B端产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/15914",
-      "positionId": "15914"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含AI相关词：「商业TNS」治理产品经理",
       "title": "「商业TNS」治理产品经理",
       "type": "社招",
@@ -528,12 +488,12 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：商业化代理商平台产品经理",
-      "title": "商业化代理商平台产品经理",
+      "reason": "标题不含AI相关词：社区评论互动产品经理",
+      "title": "社区评论互动产品经理",
       "type": "社招",
       "bu": "",
-      "url": "https://job.xiaohongshu.com/position/23202",
-      "positionId": "23202"
+      "url": "https://job.xiaohongshu.com/position/22467",
+      "positionId": "22467"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -548,12 +508,12 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：【点点】agent策略产品经理",
-      "title": "【点点】agent策略产品经理",
+      "reason": "标题不含AI相关词：小红书发布产品经理",
+      "title": "小红书发布产品经理",
       "type": "社招",
       "bu": "",
-      "url": "https://job.xiaohongshu.com/position/23144",
-      "positionId": "23144"
+      "url": "https://job.xiaohongshu.com/position/22242",
+      "positionId": "22242"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -568,12 +528,42 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：小红书发布产品经理",
-      "title": "小红书发布产品经理",
+      "reason": "标题不含AI相关词：「电商 CRM」- 产品经理",
+      "title": "「电商 CRM」- 产品经理",
       "type": "社招",
       "bu": "",
-      "url": "https://job.xiaohongshu.com/position/22242",
-      "positionId": "22242"
+      "url": "https://job.xiaohongshu.com/position/15602",
+      "positionId": "15602"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：商业化代理商平台产品经理",
+      "title": "商业化代理商平台产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/23273",
+      "positionId": "23273"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：商业化代理商平台产品经理",
+      "title": "商业化代理商平台产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/23202",
+      "positionId": "23202"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：【点点】agent策略产品经理",
+      "title": "【点点】agent策略产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/23144",
+      "positionId": "23144"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -628,16 +618,6 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：社区评论互动产品经理",
-      "title": "社区评论互动产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/22467",
-      "positionId": "22467"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含AI相关词：图文笔记消费产品经理",
       "title": "图文笔记消费产品经理",
       "type": "社招",
@@ -658,12 +638,42 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：「电商 CRM」- 产品经理",
-      "title": "「电商 CRM」- 产品经理",
+      "reason": "标题不含AI相关词：电商产品经理-价格力",
+      "title": "电商产品经理-价格力",
       "type": "社招",
       "bu": "",
-      "url": "https://job.xiaohongshu.com/position/15602",
-      "positionId": "15602"
+      "url": "https://job.xiaohongshu.com/position/23147",
+      "positionId": "23147"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「商业产品」资金交易产品经理",
+      "title": "「商业产品」资金交易产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/18849",
+      "positionId": "18849"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「商业产品」本地交易产品经理",
+      "title": "「商业产品」本地交易产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/22652",
+      "positionId": "22652"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「商业产品」专业号产品经理",
+      "title": "「商业产品」专业号产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/20955",
+      "positionId": "20955"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -678,12 +688,12 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：电商产品经理-价格力",
-      "title": "电商产品经理-价格力",
+      "reason": "标题不含AI相关词：「商业产品」搜索广告产品经理",
+      "title": "「商业产品」搜索广告产品经理",
       "type": "社招",
       "bu": "",
-      "url": "https://job.xiaohongshu.com/position/23147",
-      "positionId": "23147"
+      "url": "https://job.xiaohongshu.com/position/14316",
+      "positionId": "14316"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -728,26 +738,6 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：「商业产品」专业号产品经理",
-      "title": "「商业产品」专业号产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/20955",
-      "positionId": "20955"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：「商业产品」本地交易产品经理",
-      "title": "「商业产品」本地交易产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/22652",
-      "positionId": "22652"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含AI相关词：[蒲公英&买手]商家/服务商产品经理",
       "title": "[蒲公英&买手]商家/服务商产品经理",
       "type": "社招",
@@ -764,16 +754,6 @@
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/20154",
       "positionId": "20154"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：「商业产品」资金交易产品经理",
-      "title": "「商业产品」资金交易产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/18849",
-      "positionId": "18849"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -818,12 +798,52 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：「商业产品」搜索广告产品经理",
-      "title": "「商业产品」搜索广告产品经理",
+      "reason": "标题不含AI相关词：增长策略产品经理（数值策略方向）",
+      "title": "增长策略产品经理（数值策略方向）",
       "type": "社招",
       "bu": "",
-      "url": "https://job.xiaohongshu.com/position/14316",
-      "positionId": "14316"
+      "url": "https://job.xiaohongshu.com/position/23094",
+      "positionId": "23094"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：小红书社区推荐策略产品经理",
+      "title": "小红书社区推荐策略产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/21757",
+      "positionId": "21757"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「商业产品」内容消费方向产品经理",
+      "title": "「商业产品」内容消费方向产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/18739",
+      "positionId": "18739"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「商业产品」线索投放策略产品经理",
+      "title": "「商业产品」线索投放策略产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/14512",
+      "positionId": "14512"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：【交易产品】搜索/推荐策略产品经理",
+      "title": "【交易产品】搜索/推荐策略产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/21613",
+      "positionId": "21613"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -868,36 +888,6 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：「商业产品」内容消费方向产品经理",
-      "title": "「商业产品」内容消费方向产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/18739",
-      "positionId": "18739"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：小红书社区推荐策略产品经理",
-      "title": "小红书社区推荐策略产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/21757",
-      "positionId": "21757"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：【交易产品】搜索/推荐策略产品经理",
-      "title": "【交易产品】搜索/推荐策略产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/21613",
-      "positionId": "21613"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含AI相关词：[商业产品]酒旅行业产品经理",
       "title": "[商业产品]酒旅行业产品经理",
       "type": "社招",
@@ -924,16 +914,6 @@
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/22733",
       "positionId": "22733"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：「商业产品」线索投放策略产品经理",
-      "title": "「商业产品」线索投放策略产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/14512",
-      "positionId": "14512"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -968,6 +948,86 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
+      "reason": "标题不含AI相关词：增长产品经理（养成玩法/游戏化方向）",
+      "title": "增长产品经理（养成玩法/游戏化方向）",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/23309",
+      "positionId": "23309"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「电商B端产品」支付产品经理",
+      "title": "「电商B端产品」支付产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/16893",
+      "positionId": "16893"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：增长策略产品经理（Growth Strategy Product Manager）",
+      "title": "增长策略产品经理（Growth Strategy Product Manager）",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/23081",
+      "positionId": "23081"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「电商C端产品」市集产品经理",
+      "title": "「电商C端产品」市集产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/17799",
+      "positionId": "17799"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：【商业产品】国际化资金结算支付产品经理",
+      "title": "【商业产品】国际化资金结算支付产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/21169",
+      "positionId": "21169"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「商业产品」投放策略中台产品经理",
+      "title": "「商业产品」投放策略中台产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/20391",
+      "positionId": "20391"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「电商C端产品」- 搜索产品经理",
+      "title": "「电商C端产品」- 搜索产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/19561",
+      "positionId": "19561"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「电商C端产品」- 推荐产品经理",
+      "title": "「电商C端产品」- 推荐产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/17487",
+      "positionId": "17487"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
       "reason": "标题不含AI相关词：「投放产品经理」内容营销投放与撮合",
       "title": "「投放产品经理」内容营销投放与撮合",
       "type": "社招",
@@ -988,42 +1048,12 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：增长策略产品经理（Growth Strategy Product Manager）",
-      "title": "增长策略产品经理（Growth Strategy Product Manager）",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/23081",
-      "positionId": "23081"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：「电商B端产品」支付产品经理",
-      "title": "「电商B端产品」支付产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/16893",
-      "positionId": "16893"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含AI相关词：[商业产品]本地交易和履约产品经理",
       "title": "[商业产品]本地交易和履约产品经理",
       "type": "社招",
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/22838",
       "positionId": "22838"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：「电商C端产品」- 搜索产品经理",
-      "title": "「电商C端产品」- 搜索产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/19561",
-      "positionId": "19561"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1038,52 +1068,12 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：「商业产品」投放策略中台产品经理",
-      "title": "「商业产品」投放策略中台产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/20391",
-      "positionId": "20391"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：「电商C端产品」- 推荐产品经理",
-      "title": "「电商C端产品」- 推荐产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/17487",
-      "positionId": "17487"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：「电商C端产品」市集产品经理",
-      "title": "「电商C端产品」市集产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/17799",
-      "positionId": "17799"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含AI相关词：「电商C端产品」- 直播产品经理",
       "title": "「电商C端产品」- 直播产品经理",
       "type": "社招",
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/17731",
       "positionId": "17731"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：【商业产品】国际化资金结算支付产品经理",
-      "title": "【商业产品】国际化资金结算支付产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/21169",
-      "positionId": "21169"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1098,12 +1088,62 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
+      "reason": "标题不含AI相关词：增长产品经理（渠道换量/权益合作方向）",
+      "title": "增长产品经理（渠道换量/权益合作方向）",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/23310",
+      "positionId": "23310"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
       "reason": "标题不含AI相关词：「电商B端产品」商品诊断产品经理",
       "title": "「电商B端产品」商品诊断产品经理",
       "type": "社招",
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/17769",
       "positionId": "17769"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「电商B端产品」营销工具产品经理",
+      "title": "「电商B端产品」营销工具产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/18456",
+      "positionId": "18456"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「电商C端产品」-店铺用户产品经理",
+      "title": "「电商C端产品」-店铺用户产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/20903",
+      "positionId": "20903"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「电商B端产品」人群资产产品经理",
+      "title": "「电商B端产品」人群资产产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/21700",
+      "positionId": "21700"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「电商B端产品」结算资金产品经理",
+      "title": "「电商B端产品」结算资金产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/19497",
+      "positionId": "19497"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1128,46 +1168,6 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：「品牌与种草广告」- 品牌&种草广告产品经理",
-      "title": "「品牌与种草广告」- 品牌&种草广告产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/13907",
-      "positionId": "13907"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：「电商B端产品」营销工具产品经理",
-      "title": "「电商B端产品」营销工具产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/18456",
-      "positionId": "18456"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：「电商B端产品」结算资金产品经理",
-      "title": "「电商B端产品」结算资金产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/19497",
-      "positionId": "19497"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：「电商B端产品」履约物流产品经理",
-      "title": "「电商B端产品」履约物流产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/16892",
-      "positionId": "16892"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含AI相关词：「交易产品」可购买笔记发布侧产品经理",
       "title": "「交易产品」可购买笔记发布侧产品经理",
       "type": "社招",
@@ -1178,22 +1178,22 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：「电商B端产品」人群资产产品经理",
-      "title": "「电商B端产品」人群资产产品经理",
+      "reason": "标题不含AI相关词：「品牌与种草广告」- 品牌&种草广告产品经理",
+      "title": "「品牌与种草广告」- 品牌&种草广告产品经理",
       "type": "社招",
       "bu": "",
-      "url": "https://job.xiaohongshu.com/position/21700",
-      "positionId": "21700"
+      "url": "https://job.xiaohongshu.com/position/13907",
+      "positionId": "13907"
     },
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：「电商C端产品」-店铺用户产品经理",
-      "title": "「电商C端产品」-店铺用户产品经理",
+      "reason": "标题不含AI相关词：「电商B端产品」履约物流产品经理",
+      "title": "「电商B端产品」履约物流产品经理",
       "type": "社招",
       "bu": "",
-      "url": "https://job.xiaohongshu.com/position/20903",
-      "positionId": "20903"
+      "url": "https://job.xiaohongshu.com/position/16892",
+      "positionId": "16892"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1214,6 +1214,16 @@
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/20905",
       "positionId": "20905"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：小红书电商增长-资深用增策略产品经理",
+      "title": "小红书电商增长-资深用增策略产品经理",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/22630",
+      "positionId": "22630"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1248,22 +1258,62 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：小红书电商增长-资深用增策略产品经理",
-      "title": "小红书电商增长-资深用增策略产品经理",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/22630",
-      "positionId": "22630"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含AI相关词：内容安全治理产品经理（风控策略 / 平台治理方向）-TnS",
       "title": "内容安全治理产品经理（风控策略 / 平台治理方向）-TnS",
       "type": "社招",
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/22878",
       "positionId": "22878"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含产品相关词（当前标题：服务采购专员）",
+      "title": "服务采购专员",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/21934",
+      "positionId": "21934"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "运营岗：科技产品电商运营（创新方向）",
+      "title": "科技产品电商运营（创新方向）",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/23267",
+      "positionId": "23267"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：基础交易链路产品-redshop",
+      "title": "基础交易链路产品-redshop",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/19335",
+      "positionId": "19335"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「电商B端产品」通用岗位",
+      "title": "「电商B端产品」通用岗位",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/18470",
+      "positionId": "18470"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：「商业产品」通用岗位",
+      "title": "「商业产品」通用岗位",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/13461",
+      "positionId": "13461"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1318,16 +1368,6 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：「电商B端产品」通用岗位",
-      "title": "「电商B端产品」通用岗位",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/18470",
-      "positionId": "18470"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含产品相关词（当前标题：Android音视频开发工程师/架构师-多媒体技术）",
       "title": "Android音视频开发工程师/架构师-多媒体技术",
       "type": "社招",
@@ -1348,32 +1388,12 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：基础交易链路产品-redshop",
-      "title": "基础交易链路产品-redshop",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/19335",
-      "positionId": "19335"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含产品相关词（当前标题：PE工程师（偏iOS方向） - 主站社交）",
       "title": "PE工程师（偏iOS方向） - 主站社交",
       "type": "社招",
       "bu": "",
       "url": "https://job.xiaohongshu.com/position/20926",
       "positionId": "20926"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：「商业产品」通用岗位",
-      "title": "「商业产品」通用岗位",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/13461",
-      "positionId": "13461"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1408,16 +1428,6 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含产品相关词（当前标题：服务采购专员）",
-      "title": "服务采购专员",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/21934",
-      "positionId": "21934"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含产品相关词（当前标题：iOS开发工程师-业务中台（账号、地理位置））",
       "title": "iOS开发工程师-业务中台（账号、地理位置）",
       "type": "社招",
@@ -1448,12 +1458,12 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含产品相关词（当前标题：Agent研发leader）",
-      "title": "Agent研发leader",
+      "reason": "标题不含产品相关词（当前标题：AI Agent研发工程师（大数据运维治理方向））",
+      "title": "AI Agent研发工程师（大数据运维治理方向）",
       "type": "社招",
       "bu": "",
-      "url": "https://job.xiaohongshu.com/position/19937",
-      "positionId": "19937"
+      "url": "https://job.xiaohongshu.com/position/18949",
+      "positionId": "18949"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1468,16 +1478,6 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含产品相关词（当前标题：AI Agent研发工程师（大数据运维治理方向））",
-      "title": "AI Agent研发工程师（大数据运维治理方向）",
-      "type": "社招",
-      "bu": "",
-      "url": "https://job.xiaohongshu.com/position/18949",
-      "positionId": "18949"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含产品相关词（当前标题：存储云平台研发工程师-数据库智能化方向）",
       "title": "存储云平台研发工程师-数据库智能化方向",
       "type": "社招",
@@ -1488,12 +1488,42 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
+      "reason": "标题不含产品相关词（当前标题：Agent研发leader）",
+      "title": "Agent研发leader",
+      "type": "社招",
+      "bu": "",
+      "url": "https://job.xiaohongshu.com/position/19937",
+      "positionId": "19937"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
       "reason": "标题不含AI相关词：市集导购产品经理实习生",
       "title": "市集导购产品经理实习生",
       "type": "实习",
       "bu": "其他项目",
       "url": "https://job.xiaohongshu.com/position/23242",
       "positionId": "23242"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：产品经理实习生-电商营销",
+      "title": "产品经理实习生-电商营销",
+      "type": "实习",
+      "bu": "其他项目",
+      "url": "https://job.xiaohongshu.com/position/22884",
+      "positionId": "22884"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：跨境电商产品经理实习生",
+      "title": "跨境电商产品经理实习生",
+      "type": "实习",
+      "bu": "其他项目",
+      "url": "https://job.xiaohongshu.com/position/19577",
+      "positionId": "19577"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1518,22 +1548,12 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：产品经理实习生-电商营销",
-      "title": "产品经理实习生-电商营销",
+      "reason": "标题不含AI相关词：增长产品经理实习生（电商方向）",
+      "title": "增长产品经理实习生（电商方向）",
       "type": "实习",
       "bu": "其他项目",
-      "url": "https://job.xiaohongshu.com/position/22884",
-      "positionId": "22884"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：跨境电商产品经理实习生",
-      "title": "跨境电商产品经理实习生",
-      "type": "实习",
-      "bu": "其他项目",
-      "url": "https://job.xiaohongshu.com/position/19577",
-      "positionId": "19577"
+      "url": "https://job.xiaohongshu.com/position/23295",
+      "positionId": "23295"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1638,16 +1658,6 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含产品相关词（当前标题：数据工程实习生-国际化）",
-      "title": "数据工程实习生-国际化",
-      "type": "实习",
-      "bu": "其他项目",
-      "url": "https://job.xiaohongshu.com/position/22268",
-      "positionId": "22268"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含产品相关词（当前标题：数据开发实习生）",
       "title": "数据开发实习生",
       "type": "实习",
@@ -1658,12 +1668,12 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题含排除词「产品运营」",
-      "title": "小红书线索广告产品运营实习生",
+      "reason": "标题不含产品相关词（当前标题：Agent 基础设施研发实习生（数据库智能化方向））",
+      "title": "Agent 基础设施研发实习生（数据库智能化方向）",
       "type": "实习",
       "bu": "其他项目",
-      "url": "https://job.xiaohongshu.com/position/22919",
-      "positionId": "22919"
+      "url": "https://job.xiaohongshu.com/position/14093",
+      "positionId": "14093"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1678,12 +1688,12 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含产品相关词（当前标题：存储云平台研发实习生-数据库智能化）",
-      "title": "存储云平台研发实习生-数据库智能化",
+      "reason": "标题不含AI相关词：技术PMO实习生",
+      "title": "技术PMO实习生",
       "type": "实习",
       "bu": "其他项目",
-      "url": "https://job.xiaohongshu.com/position/14093",
-      "positionId": "14093"
+      "url": "https://job.xiaohongshu.com/position/23260",
+      "positionId": "23260"
     }
   ],
   "KEPT_BY_ERROR": []

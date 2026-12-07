@@ -1,11 +1,11 @@
 {
   "_meta": {
-    "generated_at": "2026-11-30 11:11:58",
-    "duration_sec": 45.4,
+    "generated_at": "2026-12-07 11:08:23",
+    "duration_sec": 37.1,
     "total_raw": 750,
-    "after_dedup": 220,
-    "kept": 176,
-    "excluded_hard": 40,
+    "after_dedup": 217,
+    "kept": 169,
+    "excluded_hard": 44,
     "excluded_tech": 4
   },
   "KEPT": [
@@ -63,7 +63,7 @@
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=6",
       "title": "AI产品经理-抖音生活服务",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7627117718337308981"
+      "url": "https://jobs.bytedance.com/experienced/position/7650068703044159797"
     },
     {
       "decision": "KEPT",
@@ -71,7 +71,7 @@
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=6",
       "title": "AI产品经理-抖音生活服务",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7650068703044159797"
+      "url": "https://jobs.bytedance.com/experienced/position/7627117718337308981"
     },
     {
       "decision": "KEPT",
@@ -92,26 +92,10 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
-      "title": "巨量千川平台AI产品经理 - 抖音电商",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7663060409247189301"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
       "title": "AI产品经理 - Gauth",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7675638477304072501"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
-      "title": "AI产品经理（可观测性方向）-Dev Infra",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7514278326501804295"
     },
     {
       "decision": "KEPT",
@@ -148,6 +132,14 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
+      "title": "巨量千川平台AI产品经理 - 抖音电商",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7663060409247189301"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
       "title": "AI产品经理（商家增长方向）-TikTok Shop",
       "type": "社招",
@@ -172,10 +164,18 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
-      "title": "AI产品经理-即梦",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
+      "title": "AI产品经理（可观测性方向）-Dev Infra",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7593296525797132597"
+      "url": "https://jobs.bytedance.com/experienced/position/7514280711382288647"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
+      "title": "AI产品经理（可观测性方向）-Dev Infra",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7514278326501804295"
     },
     {
       "decision": "KEPT",
@@ -188,26 +188,10 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
-      "title": "AI产品经理（可观测性方向）-Dev Infra",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7514280711382288647"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
       "title": "AI产品经理-TikTok Shop",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7592884817608657157"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=6",
-      "title": "高级AI产品经理（AI垂直场景）-集团信息系统",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7640003873964427573"
     },
     {
       "decision": "KEPT",
@@ -220,10 +204,10 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
-      "title": "AI产品经理-抖音UGC",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=6",
+      "title": "高级AI产品经理（AI垂直场景）-集团信息系统",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7481184087412246791"
+      "url": "https://jobs.bytedance.com/experienced/position/7640003873964427573"
     },
     {
       "decision": "KEPT",
@@ -268,6 +252,14 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
+      "title": "AI产品经理（AI Live方向）-TikTok Shop",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7637392077990791429"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
       "title": "AI产品经理-抖音电商",
       "type": "社招",
@@ -280,6 +272,14 @@
       "title": "商家端AI产品经理-TikTok Shop",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7695337302990522629"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
+      "title": "AI产品经理-即梦",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7593296525797132597"
     },
     {
       "decision": "KEPT",
@@ -308,6 +308,14 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
+      "title": "AI产品经理-TikTok Shop",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7581427058531453237"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=2, 信号词=['基础设施(+2)'], product_score=4",
       "title": "AI产品经理 - 开发者服务",
       "type": "社招",
@@ -317,17 +325,17 @@
       "decision": "KEPT",
       "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
-      "title": "AI产品经理-TikTok Shop",
+      "title": "AI产品经理（豆包手机助手） - AI创新业务",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7581427058531453237"
+      "url": "https://jobs.bytedance.com/experienced/position/7631098559438063925"
     },
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=5",
-      "title": "巨量千川AI产品经理 - 抖音电商",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
+      "title": "AI产品经理（用户产品）-TikTok直播",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7696027513643125045"
+      "url": "https://jobs.bytedance.com/experienced/position/7559855049893447944"
     },
     {
       "decision": "KEPT",
@@ -348,10 +356,10 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=6",
-      "title": "高级AI产品经理-飞书",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
+      "title": "AI产品经理-抖音UGC",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7322070071870212379"
+      "url": "https://jobs.bytedance.com/experienced/position/7481184087412246791"
     },
     {
       "decision": "KEPT",
@@ -373,17 +381,9 @@
       "decision": "KEPT",
       "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
-      "title": "AI产品经理（用户方向）-TikTok直播",
+      "title": "商品AI产品经理 - 抖音电商",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7535784517489264904"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
-      "title": "AI产品经理（数字人方向）-TikTok Shop",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7637392077990791429"
+      "url": "https://jobs.bytedance.com/experienced/position/7602570046460807477"
     },
     {
       "decision": "KEPT",
@@ -404,10 +404,10 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
-      "title": "大模型应用产品经理（企业智能体） - 火山引擎",
+      "reason": "技术门槛可接受 | tech_score=2, 信号词=['基础设施(+2)'], product_score=1",
+      "title": "AI策略产品经理-Dev Infra",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7506543216532769031"
+      "url": "https://jobs.bytedance.com/experienced/position/7626224941537380661"
     },
     {
       "decision": "KEPT",
@@ -420,18 +420,10 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=2, 信号词=['基础设施(+2)'], product_score=1",
-      "title": "AI策略产品经理-Dev Infra",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
+      "title": "大模型应用产品经理（企业智能体） - 火山引擎",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7626224941537380661"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=6",
-      "title": "AI数据产品经理 - 抖音电商",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7510080105990146311"
+      "url": "https://jobs.bytedance.com/experienced/position/7506543216532769031"
     },
     {
       "decision": "KEPT",
@@ -460,26 +452,10 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=5, 信号词=['模型训练(+3)', '基础设施(+2)'], product_score=7",
-      "title": "AI文件存储产品经理 - 存储",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7672979301545773365"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=6",
-      "title": "AI数据产品经理-抖音电商",
+      "title": "AI数据产品经理 - 抖音电商",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/6824438902872869134"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=5",
-      "title": "服务商平台产品经理（AI方向）-抖音生活服务",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7660432945278945589"
+      "url": "https://jobs.bytedance.com/experienced/position/7510080105990146311"
     },
     {
       "decision": "KEPT",
@@ -488,6 +464,14 @@
       "title": "高级用户产品经理（社交&AI方向）-抖音",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7504952832899991826"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
+      "title": "Seedance数据策略与评测产品经理 - AI数据与安全",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7709732052342294837"
     },
     {
       "decision": "KEPT",
@@ -580,22 +564,6 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=6",
-      "title": "履约配送策略及大模型产品经理 - 抖音电商",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7576282486238415109"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=3, 信号词=['IaaS(+3)'], product_score=2",
-      "title": "大模型产品解决方案架构师-火山引擎",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7534690650279168274"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
       "title": "大模型产品经理-网络平台产品",
       "type": "社招",
@@ -612,10 +580,18 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=6",
+      "title": "履约配送策略及大模型产品经理 - 抖音电商",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7576282486238415109"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
       "title": "豆包AI大模型产品解决方案架构师-火山方舟MaaS",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7323089843444599091"
+      "url": "https://jobs.bytedance.com/experienced/position/7491219757154158856"
     },
     {
       "decision": "KEPT",
@@ -639,7 +615,7 @@
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
       "title": "豆包AI大模型产品解决方案架构师-火山方舟MaaS",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7323089857126320410"
+      "url": "https://jobs.bytedance.com/experienced/position/7323089843444599091"
     },
     {
       "decision": "KEPT",
@@ -652,10 +628,10 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
-      "title": "大模型产品经理（AI写作/智能办公）-豆包",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
+      "title": "豆包AI大模型产品解决方案架构师-火山方舟MaaS",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7598072564382173445"
+      "url": "https://jobs.bytedance.com/experienced/position/7323089857126320410"
     },
     {
       "decision": "KEPT",
@@ -668,14 +644,6 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
-      "title": "履约治理策略及大模型产品经理 - 抖音电商",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7467891719305677064"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
       "title": "座舱大模型产品经理（语音对话） - 火山引擎",
       "type": "社招",
@@ -684,18 +652,34 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
-      "title": "大模型产品专家-火山引擎（北京/上海/深圳/杭州）",
+      "reason": "技术门槛可接受 | tech_score=3, 信号词=['IaaS(+3)'], product_score=2",
+      "title": "大模型产品解决方案架构师-火山引擎",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7483791481535432978"
+      "url": "https://jobs.bytedance.com/experienced/position/7534690650279168274"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
+      "title": "大模型产品经理（AI写作/智能办公）-豆包",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7598072564382173445"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
+      "title": "履约治理策略及大模型产品经理 - 抖音电商",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7467891719305677064"
     },
     {
       "decision": "KEPT",
       "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
-      "title": "豆包AI大模型产品解决方案架构师-火山方舟MaaS",
+      "title": "大模型产品专家-火山引擎（北京/上海/深圳/杭州）",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7491219757154158856"
+      "url": "https://jobs.bytedance.com/experienced/position/7483791481535432978"
     },
     {
       "decision": "KEPT",
@@ -748,26 +732,10 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=3, 信号词=['SFT(+3)'], product_score=4",
-      "title": "AI模型策略产品经理-飞书",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7620305191552370949"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
       "title": "商家AI助手产品经理 - 抖音电商",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7508588177525983496"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
-      "title": "AI策略产品经理（GenAI方向）-TikTok安全产品",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7587765209394579765"
     },
     {
       "decision": "KEPT",
@@ -784,6 +752,14 @@
       "title": "模型训练产品经理-AI数据与安全",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7555354393769691410"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
+      "title": "AI策略产品经理（GenAI方向） - TikTok",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7587765209394579765"
     },
     {
       "decision": "KEPT",
@@ -812,22 +788,6 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=3, 信号词=['SFT(+3)'], product_score=4",
-      "title": "AI模型策略产品经理 - 飞书 Aily & 妙搭",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7620303964044085557"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=6, 信号词=['预训练(+3)', 'SFT(+3)'], product_score=4",
-      "title": "大模型策略产品经理-AI应用与创新",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7447037591940352274"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
       "title": "VOC体验洞察高级产品经理（AI Agent方向） - 抖音电商",
       "type": "社招",
@@ -836,10 +796,26 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=3, 信号词=['模型训练(+3)'], product_score=1",
-      "title": "模型训练产品经理-AI数据与安全",
+      "reason": "技术门槛可接受 | tech_score=2, 信号词=['基础设施(+2)'], product_score=3",
+      "title": "Agent产品经理-火山引擎",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7647752087343073589"
+      "url": "https://jobs.bytedance.com/experienced/position/7044435107453471007"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=2, 信号词=['基础设施(+2)'], product_score=3",
+      "title": "Agent产品经理-火山引擎",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7044434617672714526"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=6, 信号词=['预训练(+3)', 'SFT(+3)'], product_score=4",
+      "title": "大模型策略产品经理-AI应用与创新",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7447037591940352274"
     },
     {
       "decision": "KEPT",
@@ -916,18 +892,10 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=2, 信号词=['基础设施(+2)'], product_score=3",
-      "title": "Agent产品经理-火山引擎",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
+      "title": "Agent产品经理 - AI创新业务",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7044435107453471007"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=2, 信号词=['基础设施(+2)'], product_score=3",
-      "title": "Agent产品经理-火山引擎",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7044434617672714526"
+      "url": "https://jobs.bytedance.com/experienced/position/7712425073902405941"
     },
     {
       "decision": "KEPT",
@@ -936,6 +904,14 @@
       "title": "画像中台Agent产品经理-中国广告产品",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7712418997384562949"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
+      "title": "视频创作Agent产品经理 - AI数据与安全",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7715070060132043013"
     },
     {
       "decision": "KEPT",
@@ -952,14 +928,6 @@
       "title": "CapCut高级Agent产品经理 - 剪映CapCut",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7675256783853979957"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
-      "title": "Agent产品经理 - AI创新业务",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7712425073902405941"
     },
     {
       "decision": "KEPT",
@@ -1044,18 +1012,18 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
-      "title": "商业投放策略产品经理（AI Agent 方向）-国际化",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7564728870685788421"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
       "title": "AI产品经理（履约治理与核验Agent方向）-中国广告产品",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7699045477886789893"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
+      "title": "商业投放策略产品经理（AI Agent 方向）-国际化",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7564728870685788421"
     },
     {
       "decision": "KEPT",
@@ -1076,18 +1044,18 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
-      "title": "AI音视频产品经理 - 视频架构",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7694871181719226677"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
       "title": "商业化资深评测产品经理（AI Evaluation）-国际化",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7619229567491852597"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
+      "title": "AI音视频产品经理 - 视频架构",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7694871181719226677"
     },
     {
       "decision": "KEPT",
@@ -1116,14 +1084,6 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
-      "title": "商业产品经理（达人营销平台-平台AI化方向）-国际化",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7548703046235572498"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
       "title": "AI资深产品经理（商家经营方向）-TikTok Shop",
       "type": "社招",
@@ -1140,10 +1100,10 @@
     {
       "decision": "KEPT",
       "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
-      "title": "AI产品经理（用户体验方向） - AI创新业务",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
+      "title": "商业产品经理（达人营销平台-平台AI化方向）-国际化",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7707185786642843957"
+      "url": "https://jobs.bytedance.com/experienced/position/7548703046235572498"
     },
     {
       "decision": "KEPT",
@@ -1160,6 +1120,14 @@
       "title": "AI智能产品经理-国际支付",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7597312063425562933"
+    },
+    {
+      "decision": "KEPT",
+      "stage": "全部通过",
+      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=5",
+      "title": "具身智能产品专家 - 创造力服务平台",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7714923967815715125"
     },
     {
       "decision": "KEPT",
@@ -1207,7 +1175,7 @@
       "reason": "技术门槛可接受 | tech_score=3, 信号词=['模型训练(+3)'], product_score=6",
       "title": "用户体验AI产品经理-抖音电商",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7660381777100015877"
+      "url": "https://jobs.bytedance.com/experienced/position/7660379536680585525"
     },
     {
       "decision": "KEPT",
@@ -1215,7 +1183,7 @@
       "reason": "技术门槛可接受 | tech_score=3, 信号词=['模型训练(+3)'], product_score=6",
       "title": "用户体验AI产品经理-抖音电商",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7660379536680585525"
+      "url": "https://jobs.bytedance.com/experienced/position/7660381777100015877"
     },
     {
       "decision": "KEPT",
@@ -1365,17 +1333,17 @@
       "decision": "KEPT",
       "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
-      "title": "AI产品经理（豆包搜索/火山引擎） - 创造力服务平台",
+      "title": "直播供给增长产品经理（AI智能化建设）-TikTok Shop",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/6840786941878651150"
+      "url": "https://jobs.bytedance.com/experienced/position/7623984287901567285"
     },
     {
       "decision": "KEPT",
       "stage": "全部通过",
       "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=2",
-      "title": "直播供给增长产品经理（AI智能化建设）-TikTok Shop",
+      "title": "AI产品经理（豆包搜索/火山引擎） - 创造力服务平台",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7623984287901567285"
+      "url": "https://jobs.bytedance.com/experienced/position/6840786941878651150"
     },
     {
       "decision": "KEPT",
@@ -1392,30 +1360,6 @@
       "title": "AI内容平台产品经理 - 火山引擎",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7404732223574247707"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
-      "title": "高级产品经理-智能工单与客服系统(B端)",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7560555440837822728"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=3",
-      "title": "搜索广告流量策略产品经理（AI智能体广告方向）-抖音生活服务",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7669752636237433093"
-    },
-    {
-      "decision": "KEPT",
-      "stage": "全部通过",
-      "reason": "技术门槛可接受 | tech_score=0, 信号词=[], product_score=4",
-      "title": "达人营销产品经理（AI Agent与智能撮合） - 国际化广告创意与品牌",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7561036909209602357"
     }
   ],
   "EXCLUDED_TECH": [
@@ -1472,10 +1416,26 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
+      "reason": "标题不含AI相关词：区域产品经理-TikTok Shop",
+      "title": "区域产品经理-TikTok Shop",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7678573289710618885"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
       "reason": "标题不含AI相关词：营销系统产品经理-财经",
       "title": "营销系统产品经理-财经",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7650125489665804549"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：Feed产品经理-TikTok（上海）",
+      "title": "Feed产品经理-TikTok（上海）",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7480454727579207944"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1488,18 +1448,10 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：业财产品经理-TikTok Shop",
-      "title": "业财产品经理-TikTok Shop",
+      "reason": "标题不含AI相关词：理财产品经理-财经业务",
+      "title": "理财产品经理-财经业务",
       "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7533219759408924936"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：欧美商城人群营销产品经理-TikTok Shop",
-      "title": "欧美商城人群营销产品经理-TikTok Shop",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7610317430406154549"
+      "url": "https://jobs.bytedance.com/experienced/position/7542443185839540498"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1520,18 +1472,18 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题不含AI相关词：理财产品经理-财经业务",
-      "title": "理财产品经理-财经业务",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7542443185839540498"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题含排除词「招聘」",
       "title": "产品经理（People招聘方向）-集团信息系统",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7605224548607641909"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：业财产品经理-TikTok Shop",
+      "title": "业财产品经理-TikTok Shop",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7533219759408924936"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1548,14 +1500,6 @@
       "title": "商品基础产品经理-TikTok Shop",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7408833663532894474"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：交易搜索营销产品经理-抖音搜索",
-      "title": "交易搜索营销产品经理-抖音搜索",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7156847194451790110"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1580,6 +1524,46 @@
       "title": "风控系统产品经理-TikTok",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7359130941539436851"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：直播间用户产品经理-抖音电商",
+      "title": "直播间用户产品经理-抖音电商",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7641517040751659269"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：策略产品经理（作者方向）-今日头条",
+      "title": "策略产品经理（作者方向）-今日头条",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7644934781566552373"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题含排除词「招聘」",
+      "title": "产品经理（People招聘方向）-集团信息系统",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7594814243961964805"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：供应链与物流结算产品经理-TikTok Shop",
+      "title": "供应链与物流结算产品经理-TikTok Shop",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7262651673330911548"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含AI相关词：商家端产品经理 - 抖音电商",
+      "title": "商家端产品经理 - 抖音电商",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7395411328665618739"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1616,34 +1600,10 @@
     {
       "decision": "EXCLUDED_HARD",
       "stage": "硬排除",
-      "reason": "标题含排除词「招聘」",
-      "title": "产品经理（People招聘方向）-集团信息系统",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7594814243961964805"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：供应链与物流结算产品经理-TikTok Shop",
-      "title": "供应链与物流结算产品经理-TikTok Shop",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7262651673330911548"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
       "reason": "标题不含AI相关词：独立端产品经理-抖音社交与互动",
       "title": "独立端产品经理-抖音社交与互动",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7660043925155662133"
-    },
-    {
-      "decision": "EXCLUDED_HARD",
-      "stage": "硬排除",
-      "reason": "标题不含AI相关词：商家端产品经理 - 抖音电商",
-      "title": "商家端产品经理 - 抖音电商",
-      "type": "社招",
-      "url": "https://jobs.bytedance.com/experienced/position/7395411328665618739"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1668,6 +1628,14 @@
       "title": "零钱用户增长-财经",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7512083058993498375"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "标题不含产品相关词：客户成长解决方案架构师 - 创造力服务平台",
+      "title": "客户成长解决方案架构师 - 创造力服务平台",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7661913386829367605"
     },
     {
       "decision": "EXCLUDED_HARD",
@@ -1756,6 +1724,14 @@
       "title": "云通信产品经理-火山引擎（北京/杭州）",
       "type": "社招",
       "url": "https://jobs.bytedance.com/experienced/position/7373555443489573157"
+    },
+    {
+      "decision": "EXCLUDED_HARD",
+      "stage": "硬排除",
+      "reason": "硬件产品岗：汽车智能硬件产品经理 - 创造力服务平台",
+      "title": "汽车智能硬件产品经理 - 创造力服务平台",
+      "type": "社招",
+      "url": "https://jobs.bytedance.com/experienced/position/7716503367042222341"
     },
     {
       "decision": "EXCLUDED_HARD",

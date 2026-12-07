@@ -3,23 +3,23 @@
     "script": "antgroup_social_scrape.py",
     "path": "/home/runner/work/offergo/offergo/scripts/antgroup_social_scrape.py",
     "status": "fail",
-    "duration_s": 91.3,
+    "duration_s": 94.9,
     "error": "exit_code=1",
-    "tail": "30 prod=5 total_prod=108/1149\n  [Step1] page=34 items=30 prod=2 total_prod=110/1149\n  [Step1] page=35 items=30 prod=2 total_prod=112/1149\n  [Step1] page=36 items=30 prod=4 total_prod=116/1149\n  [Step1] page=37 items=30 prod=5 total_prod=121/1149\n  [Step1] page=38 items=30 prod=3 total_prod=124/1149\n  [Step1] page=39 items=9 prod=1 total_prod=125/1149\nTraceback (most recent call last):\n  File \"/home/runner/work/offergo/offergo/scripts/antgroup_social_scrape.py\", line 343, in <module>\n    main()\n  File \"/home/runner/work/offergo/offergo/scripts/antgroup_social_scrape.py\", line 290, in main\n    json.dump(raw, open(RAW_FILE, \"w\"), ensure_ascii=False, indent=2)\n                   ^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/Users/Shared/antgroup_social_raw.json'"
+    "tail": "30 prod=6 total_prod=104/1176\n  [Step1] page=35 items=30 prod=5 total_prod=109/1176\n  [Step1] page=36 items=30 prod=3 total_prod=112/1176\n  [Step1] page=37 items=30 prod=4 total_prod=116/1176\n  [Step1] page=38 items=30 prod=5 total_prod=121/1176\n  [Step1] page=39 items=30 prod=3 total_prod=124/1176\n  [Step1] page=40 items=6 prod=1 total_prod=125/1176\nTraceback (most recent call last):\n  File \"/home/runner/work/offergo/offergo/scripts/antgroup_social_scrape.py\", line 343, in <module>\n    main()\n  File \"/home/runner/work/offergo/offergo/scripts/antgroup_social_scrape.py\", line 290, in main\n    json.dump(raw, open(RAW_FILE, \"w\"), ensure_ascii=False, indent=2)\n                   ^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/Users/Shared/antgroup_social_raw.json'"
   },
   {
     "script": "bilibili_scrape.py",
     "path": "/home/runner/work/offergo/offergo/scripts/bilibili_scrape.py",
     "status": "ok",
-    "duration_s": 26.8,
+    "duration_s": 25.6,
     "error": "",
-    "tail": "  Raw saved: 7 jobs → /home/runner/work/offergo/offergo/jobs/bilibili_campus_raw.json\n  ✅ 自助化投放产品经理-实习生\n  ✅ 广告投放平台产品经理\n  ✅ 产品经理实习生\n  ✅ 产品经理实习生（创作服务AI提效方向）\n  ✅ bilibili_campus: 4 AI PM | 3 excluded\n\n==================================================\n[bilibili_intern] Fetching 实习...\n  total=1 pages=1\n  page1: +1\n  Raw saved: 1 jobs → /home/runner/work/offergo/offergo/jobs/bilibili_intern_raw.json\n  ✅ 增长策略产品经理【2027届】\n  ✅ bilibili_intern: 1 AI PM | 0 excluded\n\n\n=== 汇总 ===\nbilibili_social: 30 AI PM 岗位\nbilibili_campus: 4 AI PM 岗位\nbilibili_intern: 1 AI PM 岗位"
+    "tail": "  Raw saved: 6 jobs → /home/runner/work/offergo/offergo/jobs/bilibili_campus_raw.json\n  ✅ 自助化投放产品经理-实习生\n  ✅ 广告投放平台产品经理\n  ✅ 产品经理实习生\n  ✅ 产品经理实习生（创作服务AI提效方向）\n  ✅ bilibili_campus: 4 AI PM | 2 excluded\n\n==================================================\n[bilibili_intern] Fetching 实习...\n  total=1 pages=1\n  page1: +1\n  Raw saved: 1 jobs → /home/runner/work/offergo/offergo/jobs/bilibili_intern_raw.json\n  ✅ 增长策略产品经理【2027届】\n  ✅ bilibili_intern: 1 AI PM | 0 excluded\n\n\n=== 汇总 ===\nbilibili_social: 29 AI PM 岗位\nbilibili_campus: 4 AI PM 岗位\nbilibili_intern: 1 AI PM 岗位"
   },
   {
     "script": "didi_campus_scrape.py",
     "path": "/home/runner/work/offergo/offergo/scripts/didi_campus_scrape.py",
     "status": "fail",
-    "duration_s": 36.6,
+    "duration_s": 36.2,
     "error": "exit_code=1",
     "tail": "            text=1028chars\n  [Step1] 5/8: 急\n27届秋招-c++研发工程师                                    text=1569chars\n  [Step1] 6/8: 急\n27届秋招-研发工程师-AI Dev                                text=1175chars\n  [Step1] 7/8: 27届秋招-算法工程师（用户平台部）                                  text=1416chars\n  [Step1] 8/8: 急\n27届秋招-引擎研发工程师（Spark）                              text=1337chars\nTraceback (most recent call last):\n  File \"/home/runner/work/offergo/offergo/scripts/didi_campus_scrape.py\", line 222, in <module>\n    main()\n  File \"/home/runner/work/offergo/offergo/scripts/didi_campus_scrape.py\", line 182, in main\n    json.dump(raw_jobs, open(RAW_FILE, \"w\"), ensure_ascii=False, indent=2)\n                        ^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/Users/Shared/didi_campus_raw.json'"
   },
@@ -27,15 +27,15 @@
     "script": "didi_social_scrape.py",
     "path": "/home/runner/work/offergo/offergo/scripts/didi_social_scrape.py",
     "status": "fail",
-    "duration_s": 54.3,
+    "duration_s": 49.8,
     "error": "exit_code=1",
-    "tail": "  [List] page=3  累计=30/112\n  [List] page=4  累计=40/112\n  [List] page=5  累计=50/112\n  [List] page=6  累计=60/112\n  [List] page=7  累计=70/112\n  [List] page=8  累计=80/112\n  [List] page=9  累计=90/112\n  [List] page=10  累计=100/112\n  [List] page=11  累计=110/112\n  [List] page=12  累计=112/112\n[Step1] 列表共 112 条\n[Step2] urllib 并发抓取详情...\n[Step2] 详情补全完成\nTraceback (most recent call last):\n  File \"/home/runner/work/offergo/offergo/scripts/didi_social_scrape.py\", line 316, in <module>\n    main()\n  File \"/home/runner/work/offergo/offergo/scripts/didi_social_scrape.py\", line 285, in main\n    json.dump(raw_items, open(RAW_FILE, \"w\"), ensure_ascii=False, indent=2)\n                         ^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/Users/Shared/didi_social_raw.json'"
+    "tail": "  [List] page=1  累计=10/99\n  [List] page=2  累计=20/99\n  [List] page=3  累计=30/99\n  [List] page=4  累计=40/99\n  [List] page=5  累计=50/99\n  [List] page=6  累计=60/99\n  [List] page=7  累计=70/99\n  [List] page=8  累计=80/99\n  [List] page=9  累计=90/99\n  [List] page=10  累计=99/99\n[Step1] 列表共 99 条\n[Step2] urllib 并发抓取详情...\n[Step2] 详情补全完成\nTraceback (most recent call last):\n  File \"/home/runner/work/offergo/offergo/scripts/didi_social_scrape.py\", line 316, in <module>\n    main()\n  File \"/home/runner/work/offergo/offergo/scripts/didi_social_scrape.py\", line 285, in main\n    json.dump(raw_items, open(RAW_FILE, \"w\"), ensure_ascii=False, indent=2)\n                         ^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/Users/Shared/didi_social_raw.json'"
   },
   {
     "script": "jd_campus_scrape.py",
     "path": "/home/runner/work/offergo/offergo/scripts/jd_campus_scrape.py",
     "status": "fail",
-    "duration_s": 3.0,
+    "duration_s": 2.4,
     "error": "exit_code=1",
     "tail": "Traceback (most recent call last):\n  File \"/home/runner/work/offergo/offergo/scripts/jd_campus_scrape.py\", line 368, in <module>\n    main()\n  File \"/home/runner/work/offergo/offergo/scripts/jd_campus_scrape.py\", line 253, in main\n    with open(raw_path, \"w\", encoding=\"utf-8\") as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/Users/Shared/jd_campus_plan45_raw.json'"
   },
@@ -43,7 +43,7 @@
     "script": "jd_social_scrape.py",
     "path": "/home/runner/work/offergo/offergo/scripts/jd_social_scrape.py",
     "status": "fail",
-    "duration_s": 28.6,
+    "duration_s": 25.2,
     "error": "exit_code=1",
     "tail": "Traceback (most recent call last):\n  File \"/home/runner/work/offergo/offergo/scripts/jd_social_scrape.py\", line 298, in <module>\n    main()\n  File \"/home/runner/work/offergo/offergo/scripts/jd_social_scrape.py\", line 190, in main\n    with open(RAW_PATH_DEFAULT, \"w\", encoding=\"utf-8\") as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/Users/Shared/jd_social_raw.json'"
   },
@@ -51,7 +51,7 @@
     "script": "kuaishou_campus_intern_scrape.py",
     "path": "/home/runner/work/offergo/offergo/scripts/kuaishou_campus_intern_scrape.py",
     "status": "ok",
-    "duration_s": 2.9,
+    "duration_s": 2.0,
     "error": "",
     "tail": "  ✗ 【留用实习】用户产品经理  (手工排除)\n  ✗ 【留用实习】数据产品经理  (手工排除)\n  ✗ 【留用实习】平台产品经理-商业产品  (手工排除)\n  ✗ 【留用实习】平台产品经理-本地生活  (手工排除)\n  ✗ 【留用实习】海外电商产品经理  (手工排除)\n  ✗ 【留用实习】海外产品经理  (手工排除)\n  ✗ 【留用实习】产品运营-商业产品  (手工排除)\n  ✗ 【留用实习】用户产品经理-音乐方向  (手工排除)\n[Step6] SPA 根路径验证: https://campus.kuaishou.cn/recruit/campus/e/\n[Step6] root URL → HTTP 200\n\n[Done] 最终保留：4 条  排除：11 条\n  结果 → /home/runner/work/offergo/offergo/jobs/kuaishou_campus_intern_jobs.json\n  排除 → /home/runner/work/offergo/offergo/jobs/kuaishou_campus_intern_excluded.json\n\n[最终保留岗位]\n  ★AI★ [11474] 【留用实习】平台产品经理-智能平台\n      [11300] 【留用实习】策略产品经理\n  ★AI★ [11245] 【留用实习】AI Agent产品经理\n  ★AI★ [11453] 【留用实习】平台产品经理-AI平台"
   },
@@ -59,7 +59,7 @@
     "script": "kuaishou_combined_scrape.py",
     "path": "/home/runner/work/offergo/offergo/scripts/kuaishou_combined_scrape.py",
     "status": "fail",
-    "duration_s": 0.1,
+    "duration_s": 0.0,
     "error": "exit_code=1",
     "tail": "Traceback (most recent call last):\n  File \"/home/runner/work/offergo/offergo/scripts/kuaishou_combined_scrape.py\", line 26, in <module>\n    OUT_DIR = get_jobs_dir()\n              ^^^^^^^^^^^^\nNameError: name 'get_jobs_dir' is not defined"
   },
@@ -67,64 +67,64 @@
     "script": "kuaishou_zhaopin_intern_scrape.py",
     "path": "/home/runner/work/offergo/offergo/scripts/kuaishou_zhaopin_intern_scrape.py",
     "status": "ok",
-    "duration_s": 88.5,
+    "duration_s": 83.6,
     "error": "",
-    "tail": "  ★AI [31893] 聚星产品经理实习生（达人营销方向）-【商业化】\n  ★AI [32090] 电商广告策略产品实习生-【电商】\n      [31849] 商业化策略产品实习生（电商广告）-【电商】\n      [31750] 用户产品经理实习生（直播间方向）-【电商】\n      [31751] 商城店铺产品实习生-【电商】\n  ★AI [30901] 搜索产品实习生-【电商】\n  ★AI [31503] 创作工具产品实习生（可灵AI专项）\n  ★AI [31460] 商业化产品实习生（短剧广告方向）\n  ★AI [24393] 平台产品实习生-【商业化】\n      [31056] 商业化策略产品实习生\n  ★AI [30910] AI图片模型产品实习生（AIGC 生图方向）\n      [31025] 战斗策划实习生-【游戏事业部】\n  ★AI [27054] 平台产品设计实习生-【综效线-企业应用部】\n  ★AI [29363] 影像产品实习生（模板方向）-【主站】\n  ★AI [29654] 策略产品实习生-【商业化】\n  ★AI [30398] 产品经理实习生（搜索广告）-【商业化】\n  ★AI [30248] AI平台产品经理实习生（可灵AI专项）\n  ★AI [26995] AI应用产品实习生 -【综效线-企业应用部】\n  ★AI [21452] AI平台产品实习\n      [21722] 策略产品实习生-【商业化】"
+    "tail": "  ★AI [28594] 产品运营实习生（AIGC方向）-【商业化】\n      [32339] 营销玩法产品实习生-【电商】\n      [31828] 产品实习生（游戏生态业务部）-【商业化】\n  ★AI [32234] 游戏产品实习生（分发体验方向）-【商业化】\n  ★AI [31893] 聚星产品经理实习生（达人营销方向）-【商业化】\n  ★AI [32090] 电商广告策略产品实习生-【电商】\n      [31849] 商业化策略产品实习生（电商广告）-【电商】\n      [31750] 用户产品经理实习生（直播间方向）-【电商】\n      [31751] 商城店铺产品实习生-【电商】\n  ★AI [30901] 搜索产品实习生-【电商】\n  ★AI [31503] 创作工具产品实习生（可灵AI专项）\n  ★AI [24393] 平台产品实习生-【商业化】\n  ★AI [30910] AI图片模型产品实习生（AIGC 生图方向）\n      [31025] 战斗策划实习生-【游戏事业部】\n  ★AI [29363] 影像产品实习生（模板方向）-【主站】\n  ★AI [29654] 策略产品实习生-【商业化】\n  ★AI [30398] 产品经理实习生（搜索广告）-【商业化】\n  ★AI [30248] AI平台产品经理实习生（可灵AI专项）\n  ★AI [21452] AI平台产品实习\n      [21722] 策略产品实习生-【商业化】"
   },
   {
     "script": "kuaishou_zhaopin_social_scrape.py",
     "path": "/home/runner/work/offergo/offergo/scripts/kuaishou_zhaopin_social_scrape.py",
     "status": "ok",
-    "duration_s": 75.3,
+    "duration_s": 63.8,
     "error": "",
-    "tail": "  ★AI [31490] 广告策略产品-【游戏生态业务部】\n  ★AI [30159] 商业化策略产品经理（游戏行业）-【商业化】\n  ★AI [32087] 模型数据策略产品经理-【可灵AI】\n  ★AI [31961] 风控平台产品经理-【商业化】\n  ★AI [30193] 策略产品经理（内容消费方向）-【商业化】\n  ★AI [31827] AIGC产品专家-【商业化】\n  ★AI [30556] 高级数据产品经理-【可灵AI专项】\n  ★AI [30282] 大模型产品经理 （AI Coding / Agentic 方向）\n  ★AI [29513] 智能风控平台产品负责人-【商业化】\n      [25515] 数据产品（流量管理方向）\n  ★AI [29042] 数据产品经理-商业化数据中心\n  ★AI [29039] 数据产品经理-生活服务数据中心\n  ★AI [31340] 广告策略产品经理（通用方向）- 【商业化】\n      [30710] 快手商城增长产品经理-【电商】\n  ★AI [31265] 智能投放产品专家-【商业化】\n  ★AI [24976] 大模型应用产品经理\n      [29563] 系统策划-【游戏事业部】\n  ★AI [30042] 平台产品经理（智能风控）-【商业化】\n  ★AI [27135] 生态策略产品经理-【商业化】\n  ★AI [23603] AI平台产品经理"
+    "tail": "      [28139] 增长高阶产品-【主站】\n  ★AI [29920] 游戏消费体验产品（直播）-【主站】\n  ★AI [31490] 广告策略产品-【游戏生态业务部】\n  ★AI [32087] 模型数据策略产品经理-【可灵AI】\n  ★AI [31961] 风控平台产品经理-【商业化】\n  ★AI [31827] AIGC产品专家-【商业化】\n  ★AI [30556] 高级数据产品经理-【可灵AI专项】\n  ★AI [30282] 大模型产品经理 （AI Coding / Agentic 方向）\n  ★AI [29513] 智能风控平台产品负责人-【商业化】\n      [25515] 数据产品（流量管理方向）\n  ★AI [29042] 数据产品经理-商业化数据中心\n  ★AI [29039] 数据产品经理-生活服务数据中心\n  ★AI [31340] 广告策略产品经理（通用方向）- 【商业化】\n      [30710] 快手商城增长产品经理-【电商】\n  ★AI [31265] 智能投放产品专家-【商业化】\n  ★AI [24976] 大模型应用产品经理\n      [29563] 系统策划-【游戏事业部】\n  ★AI [30042] 平台产品经理（智能风控）-【商业化】\n  ★AI [27135] 生态策略产品经理-【商业化】\n  ★AI [23603] AI平台产品经理"
   },
   {
     "script": "pdd_social_scrape.py",
     "path": "/home/runner/work/offergo/offergo/scripts/pdd_social_scrape.py",
     "status": "ok",
-    "duration_s": 247.1,
+    "duration_s": 242.3,
     "error": "",
-    "tail": "  https://careers.pddglobalhr.com/jobs/detail?code=PR024208 → True\n  https://careers.pddglobalhr.com/jobs/detail?code=PR023937 → True\n  https://careers.pddglobalhr.com/jobs/detail?code=PR024892 → True\n\n=== Step8: 保存 ===\n\n✅ 最终结果: 10 AI PM岗位\n  [PR024998] AI产品经理-C端履约体验方向 | \n  [PR024237] C端资深智能产品经理 | \n  [PR024208] C端智能产品经理 | \n  [PR023937] Agent智能服务产品经理 | \n  [PR024892] C端AI产品经理 | \n  [PR024491] Agent策略产品经理（商家服务态度方向） | \n  [PR023782] Agent策略产品经理 | \n  [PR022066] AIGC策略产品经理-广告用增方向 | \n  [PR024821] 商家经营Agent产品经理 | \n  [PR023593] 智能服务产品经理 | \n\n输出: /home/runner/work/offergo/offergo/jobs/pdd_social_jobs.json\n排除: /home/runner/work/offergo/offergo/jobs/pdd_social_excluded.json (71条)"
+    "tail": "  https://careers.pddglobalhr.com/jobs/detail?code=PR024237 → True\n  https://careers.pddglobalhr.com/jobs/detail?code=PR023937 → True\n\n=== Step8: 保存 ===\n\n✅ 最终结果: 11 AI PM岗位\n  [PR021574] 智能客服产品经理 | \n  [PR024998] AI产品经理-C端履约体验方向 | \n  [PR024208] C端智能产品经理 | \n  [PR024237] C端资深智能产品经理 | \n  [PR023937] Agent智能服务产品经理 | \n  [PR024892] C端AI产品经理 | \n  [PR024491] Agent策略产品经理（商家服务态度方向） | \n  [PR023782] Agent策略产品经理 | \n  [PR022066] AIGC策略产品经理-广告用增方向 | \n  [PR024821] 商家经营Agent产品经理 | \n  [PR023593] 智能服务产品经理 | \n\n输出: /home/runner/work/offergo/offergo/jobs/pdd_social_jobs.json\n排除: /home/runner/work/offergo/offergo/jobs/pdd_social_excluded.json (71条)"
   },
   {
     "script": "tencent_scrape.py",
     "path": "/home/runner/work/offergo/offergo/scripts/tencent_scrape.py",
     "status": "ok",
-    "duration_s": 26.4,
+    "duration_s": 13.7,
     "error": "",
-    "tail": "G]\n  ★AI [2100413634491629568] 混元模型商业化运营负责人/专家（深圳/北京）  [TEG]\n  ★AI [2108144064942751744] 腾讯营销-行业策略产品经理-非闭环电商方向  [CDG]\n  ★AI [2103032394406871040] 腾讯安全-流量反欺诈产品运营经理  [CSIG]\n  ★AI [2104460200441462784] 云服务器产品经理（AI 创新方向）  [CSIG]\n      [2095435046952546304] 采购供应系统产品经理  [CSIG]\n  ★AI [2101890742808133632] WorkBuddy-生态产品经理(生态策略)（北上深）  [CSIG]\n  ★AI [2096804373228339200] 腾讯游戏-语音大模型数据策略产品经理-端到端同传  [IEG]\n  ★AI [2099353690635939840] 腾讯云-AgentRuntime高级产品解决方案架构师(国际化方向)(北京/上海)  [CSIG]\n  ★AI [2094261497281818624] 混元大模型平台产品经理（北京/深圳）  [TEG]\n  ★AI [2100482610328420352] 企业微信-AI产品经理-邮箱方向  [WXG]\n  ★AI [2100123325652189184] 腾讯云DataBuddy-高级产品经理-本体语义/数据应用方向  [CSIG]\n  ★AI [2099697941932584960] 火龙漫剧-商业产品高级经理(北京/深圳)  [PCG]\n  ★AI [2099353697644625920] 腾讯云-云原生高级产品经理  [CSIG]\n  ★AI [2095081236304408576] 腾讯视频-游戏业务专家  [PCG]"
+    "tail": "y  [CSIG]\n      [2110994905454264320] 腾讯金融科技-支付平台产品经理(深圳)  [CDG]\n  ★AI [2110978727231008768] 腾讯地图-AI策略产品经理  [CSIG]\n  ★AI [2110978729676292096] 腾讯地图-AI策略产品经理  [CSIG]\n      [2109141084159524864] 电商-oms产品经理-云mall  [CSIG]\n  ★AI [2109847133833310208] 微信基础-大模型评测产品经理  [WXG]\n  ★AI [2100413634491629568] 混元模型商业化运营负责人/专家（深圳/北京）  [TEG]\n  ★AI [2103032394406871040] 腾讯安全-流量反欺诈产品运营经理  [CSIG]\n  ★AI [2104460200441462784] 云服务器产品经理（AI 创新方向）  [CSIG]\n  ★AI [2101890742808133632] WorkBuddy-生态产品经理(生态策略)（北上深）  [CSIG]\n  ★AI [2099353690635939840] 腾讯云-AgentRuntime高级产品解决方案架构师(国际化方向)(北京/上海)  [CSIG]\n  ★AI [2100482610328420352] 企业微信-AI产品经理-邮箱方向  [WXG]\n  ★AI [2100123325652189184] 腾讯云DataBuddy-高级产品经理-本体语义/数据应用方向  [CSIG]\n  ★AI [2099697941932584960] 火龙漫剧-商业产品高级经理(北京/深圳)  [PCG]\n  ★AI [2099353697644625920] 腾讯云-云原生高级产品经理  [CSIG]"
   },
   {
     "script": "xiaomi_intern_scrape.py",
     "path": "/home/runner/work/offergo/offergo/scripts/xiaomi_intern_scrape.py",
     "status": "ok",
-    "duration_s": 29.5,
+    "duration_s": 27.0,
     "error": "",
-    "tail": "  ✅ Agent评测产品经理实习生\n  ✅ 数据产品经理实习生\n  ✅ 语音产品经理实习生\n  ✅ 产品经理实习生-2027届\n  ✅ 音频产品经理-2027届\n  ✅ 产品经理\n  ✅ 车载小爱产品经理-2027届\n  ✅ AI培训方向产品经理\n  ✅ 产品经理实习生\n  ✅ 产品经理实习生\n  ✅ AI产品经理实习生\n  ✅ AI产品经理实习生（摄影与视觉美学方向）\n  ✅ 小米汽车-自动驾驶-行车产品经理实习生\n  ✅ 小米汽车 - 自动驾驶- 行车（城区）产品经理 - 实习\n  ✅ 产品经理实习生（智能网联方向）—上海\n  ✅ 小米汽车 - 自动驾驶- 行车产品经理 - 暑期实习\n\n==================================================\n✅ AI PM 实习: 21 条 | 排除: 39 条\nSaved to /home/runner/work/offergo/offergo/jobs/"
+    "tail": "  ✅ AI语音产品经理实习生-车载方向-2027届\n  ✅ 产品经理实习生-2027届\n  ✅ 终端AI产品经理-实习生-2027届\n  ✅ Agent评测产品经理实习生\n  ✅ 数据产品经理实习生\n  ✅ 音频产品经理-2027届\n  ✅ 产品经理\n  ✅ 车载小爱产品经理-2027届\n  ✅ AI培训方向产品经理\n  ✅ 产品经理实习生\n  ✅ 产品经理实习生\n  ✅ AI产品经理实习生（摄影与视觉美学方向）\n  ✅ 小米汽车-自动驾驶-行车产品经理实习生\n  ✅ 小米汽车 - 自动驾驶- 行车（城区）产品经理 - 实习\n  ✅ 产品经理实习生（智能网联方向）—上海\n  ✅ 小米汽车 - 自动驾驶- 行车产品经理 - 暑期实习\n\n==================================================\n✅ AI PM 实习: 16 条 | 排除: 38 条\nSaved to /home/runner/work/offergo/offergo/jobs/"
   },
   {
     "script": "wangyi_scraper.py",
     "path": "/home/runner/work/offergo/offergo/scripts/wangyi_scraper.py",
     "status": "ok",
-    "duration_s": 286.8,
+    "duration_s": 254.8,
     "error": "",
-    "tail": "  去重后: 2477 条（去除 8 条重复）\n\n[Step 3] 筛选\n  硬排除:     2433 条\n  非AI相关:     0 条\n  技术门槛高:   0 条\n  异常保留:     0 条\n  ✅ 保留:      44 条\n\n[Step 4] 格式化\n\n[Step 5] 写入文件\n  ✅ /home/runner/work/offergo/offergo/jobs/wangyi_jobs.json (44 条最终岗位)\n  ✅ /home/runner/work/offergo/offergo/jobs/wangyi_audit.json (2477 条决策记录)\n\n============================================================\n完成  耗时 286.6s\n  实习 8 条\n  社招 36 条\n============================================================"
+    "tail": "  去重后: 2474 条（去除 8 条重复）\n\n[Step 3] 筛选\n  硬排除:     2429 条\n  非AI相关:     0 条\n  技术门槛高:   0 条\n  异常保留:     0 条\n  ✅ 保留:      45 条\n\n[Step 4] 格式化\n\n[Step 5] 写入文件\n  ✅ /home/runner/work/offergo/offergo/jobs/wangyi_jobs.json (45 条最终岗位)\n  ✅ /home/runner/work/offergo/offergo/jobs/wangyi_audit.json (2474 条决策记录)\n\n============================================================\n完成  耗时 254.7s\n  实习 8 条\n  社招 37 条\n============================================================"
   },
   {
     "script": "bytedance_scraper.py",
     "path": "/home/runner/work/offergo/offergo/scripts/bytedance_scraper.py",
     "status": "ok",
-    "duration_s": 45.5,
+    "duration_s": 37.2,
     "error": "",
-    "tail": "  [实习] 「智能产品」 →共493条 [1✓]\n\n  原始: 750 条\n  去重后: 220 条\n\n[Step 2] 筛选\n  硬排除:      40 条\n  技术门槛高:   4 条\n  ✅ 保留:     176 条\n\n[Step 3] 写入文件\n  ✅ bytedance_jobs.json (176 条)\n  ✅ bytedance_audit.json (220 条决策记录)\n\n============================================================\n完成  耗时 45.4s\n  实习: 0 条\n  校招: 0 条\n  社招: 176 条\n============================================================"
+    "tail": "  [实习] 「智能产品」 →共502条 [1✓]\n\n  原始: 750 条\n  去重后: 217 条\n\n[Step 2] 筛选\n  硬排除:      44 条\n  技术门槛高:   4 条\n  ✅ 保留:     169 条\n\n[Step 3] 写入文件\n  ✅ bytedance_jobs.json (169 条)\n  ✅ bytedance_audit.json (217 条决策记录)\n\n============================================================\n完成  耗时 37.1s\n  实习: 0 条\n  校招: 0 条\n  社招: 169 条\n============================================================"
   },
   {
     "script": "小红书_scraper.py",
     "path": "/home/runner/work/offergo/offergo/scripts/小红书_scraper.py",
     "status": "ok",
-    "duration_s": 71.0,
+    "duration_s": 59.2,
     "error": "",
-    "tail": "\n[Step 3] 筛选\n  硬排除:     129 条\n  非AI相关:     0 条\n  技术门槛高:   0 条\n  异常保留:     0 条\n  ✅ 保留:      38 条\n\n[Step 4] 格式化\n\n[Step 5] 写入文件\n  ✅ xiaohongshu_jobs.json (38 条最终岗位)\n  ✅ xiaohongshu_audit.json (167 条决策记录)\n\n============================================================\n完成  耗时 70.9s\n  实习 8 条\n  校招 1 条\n  社招 29 条\n============================================================"
+    "tail": "\n[Step 3] 筛选\n  硬排除:     132 条\n  非AI相关:     0 条\n  技术门槛高:   0 条\n  异常保留:     0 条\n  ✅ 保留:      36 条\n\n[Step 4] 格式化\n\n[Step 5] 写入文件\n  ✅ xiaohongshu_jobs.json (36 条最终岗位)\n  ✅ xiaohongshu_audit.json (168 条决策记录)\n\n============================================================\n完成  耗时 59.1s\n  实习 6 条\n  校招 1 条\n  社招 29 条\n============================================================"
   }
 ]

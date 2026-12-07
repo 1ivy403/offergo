@@ -57,16 +57,16 @@
   },
   {
     "file": "bilibili_social_jobs.json",
-    "jobs": 30,
-    "urls_checked": 30,
+    "jobs": 29,
+    "urls_checked": 29,
     "urls_skipped_feishu": 0,
     "expired_marked": 0,
     "sample_dead": []
   },
   {
     "file": "bytedance_jobs.json",
-    "jobs": 176,
-    "urls_checked": 176,
+    "jobs": 169,
+    "urls_checked": 169,
     "urls_skipped_feishu": 0,
     "expired_marked": 0,
     "sample_dead": []
@@ -225,16 +225,16 @@
   },
   {
     "file": "kuaishou_zhaopin_intern_jobs.json",
-    "jobs": 113,
-    "urls_checked": 113,
+    "jobs": 110,
+    "urls_checked": 110,
     "urls_skipped_feishu": 0,
     "expired_marked": 0,
     "sample_dead": []
   },
   {
     "file": "kuaishou_zhaopin_social_jobs.json",
-    "jobs": 128,
-    "urls_checked": 128,
+    "jobs": 92,
+    "urls_checked": 92,
     "urls_skipped_feishu": 0,
     "expired_marked": 0,
     "sample_dead": []
@@ -409,8 +409,8 @@
   },
   {
     "file": "pdd_social_jobs.json",
-    "jobs": 10,
-    "urls_checked": 10,
+    "jobs": 11,
+    "urls_checked": 11,
     "urls_skipped_feishu": 0,
     "expired_marked": 0,
     "sample_dead": []
@@ -462,10 +462,10 @@
     "urls_skipped_feishu": 0,
     "expired_marked": 10,
     "sample_dead": [
-      "https://hr.sensetime.com/SU60fa3bdabef57c1023fc1cbc/pb/posDetail.html?postId=690354bdaffb6246022fc664&postType=society",
-      "https://hr.sensetime.com/SU60fa3bdabef57c1023fc1cbc/pb/posDetail.html?postId=681b01e46202cc61e9bb5fda&postType=society",
-      "https://hr.sensetime.com/SU60fa3bdabef57c1023fc1cbc/pb/posDetail.html?postId=6821ab4574b1756aec392745&postType=society",
+      "https://hr.sensetime.com/SU60fa3bdabef57c1023fc1cbc/pb/posDetail.html?postId=69b238d28e515379dc126af3&postType=society",
       "https://hr.sensetime.com/SU60fa3bdabef57c1023fc1cbc/pb/posDetail.html?postId=69a688ff10919a570b5a2e57&postType=society",
+      "https://hr.sensetime.com/SU60fa3bdabef57c1023fc1cbc/pb/posDetail.html?postId=6821ab4574b1756aec392745&postType=society",
+      "https://hr.sensetime.com/SU60fa3bdabef57c1023fc1cbc/pb/posDetail.html?postId=690354bdaffb6246022fc664&postType=society",
       "https://hr.sensetime.com/SU60fa3bdabef57c1023fc1cbc/pb/posDetail.html?postId=69df5bd0e49e0e559f0f94bc&postType=society"
     ]
   },
@@ -559,16 +559,16 @@
   },
   {
     "file": "wangyi_jobs.json",
-    "jobs": 44,
-    "urls_checked": 44,
+    "jobs": 45,
+    "urls_checked": 45,
     "urls_skipped_feishu": 0,
     "expired_marked": 0,
     "sample_dead": []
   },
   {
     "file": "xiaohongshu_jobs.json",
-    "jobs": 38,
-    "urls_checked": 38,
+    "jobs": 36,
+    "urls_checked": 36,
     "urls_skipped_feishu": 0,
     "expired_marked": 0,
     "sample_dead": []
@@ -578,23 +578,25 @@
     "jobs": 3,
     "urls_checked": 3,
     "urls_skipped_feishu": 0,
-    "expired_marked": 1,
+    "expired_marked": 3,
     "sample_dead": [
+      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7613721549363284251",
+      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7613723748080617754",
       "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7623315253073824009"
     ]
   },
   {
     "file": "xiaomi_intern_jobs.json",
-    "jobs": 21,
-    "urls_checked": 21,
+    "jobs": 16,
+    "urls_checked": 16,
     "urls_skipped_feishu": 0,
-    "expired_marked": 20,
+    "expired_marked": 16,
     "sample_dead": [
-      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7704124973527288127",
-      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7698670715339426091",
+      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7714220317124610345",
       "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7707540279415834930",
+      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7686831256054860073",
       "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7699746217916483876",
-      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7695738836218890550"
+      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7698670715339426091"
     ]
   },
   {
@@ -602,13 +604,13 @@
     "jobs": 26,
     "urls_checked": 26,
     "urls_skipped_feishu": 0,
-    "expired_marked": 25,
+    "expired_marked": 26,
     "sample_dead": [
-      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7508641517943275629",
-      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7616624186430277930",
       "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7505968665029066860",
-      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7525269283527966829",
-      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7501913192727363693"
+      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7501913192727363693",
+      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7616583418520537382",
+      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7568397033129003307",
+      "https://xiaomi.jobs.f.mioffice.cn/position-detail/?id=7508641517943275629"
     ]
   },
   {
